@@ -1,0 +1,15 @@
+Java is a high level programming language.
+
+Java is widely used for backend development.
+
+Java supports object oriented programming.
+
+Java applications run on the Java Virtual Machine.
+
+Java is platform independent.
+
+Java is used in Spring Boot enterprise applications.
+
+Java supports multithreading and collections.
+
+Java is commonly used in Android development and cloud applications.

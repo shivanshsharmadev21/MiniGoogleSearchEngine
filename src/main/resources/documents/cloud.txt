@@ -1,0 +1,15 @@
+Cloud computing provides on demand computing resources.
+
+AWS is the most popular cloud platform.
+
+Microsoft Azure and Google Cloud Platform are widely used.
+
+Cloud computing supports scalability and high availability.
+
+Docker and Kubernetes are commonly used in cloud deployments.
+
+Java applications can be deployed on cloud infrastructure.
+
+DevOps practices improve cloud deployment automation.
+
+CI CD pipelines automate software delivery.
