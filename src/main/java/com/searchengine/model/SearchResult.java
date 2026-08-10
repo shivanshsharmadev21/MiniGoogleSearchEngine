@@ -7,10 +7,12 @@ public class SearchResult {
     private final int occurrences;
     private final String snippet;
 
-    public SearchResult(Document document,
-                        double score,
-                        int occurrences,
-                        String snippet) {
+    public SearchResult(
+            Document document,
+            double score,
+            int occurrences,
+            String snippet) {
+
         this.document = document;
         this.score = score;
         this.occurrences = occurrences;
@@ -35,9 +37,11 @@ public class SearchResult {
 
     @Override
     public String toString() {
-        return "\nDocument : " + document.getFileName() +
-                "\nScore    : " + score +
-                "\nMatches  : " + occurrences +
-                "\nSnippet  : " + snippet;
+        return "SearchResult{" +
+                "file='" + document.getFileName() + '\'' +
+                ", score=" + score +
+                ", occurrences=" + occurrences +
+                ", snippet='" + snippet + '\'' +
+                '}';
     }
 }

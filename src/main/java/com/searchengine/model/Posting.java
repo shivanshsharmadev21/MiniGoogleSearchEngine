@@ -1,6 +1,7 @@
 package com.searchengine.model;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class Posting {
@@ -29,7 +30,7 @@ public class Posting {
     }
 
     public List<Integer> getPositions() {
-        return positions;
+        return Collections.unmodifiableList(positions);
     }
 
     @Override

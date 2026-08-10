@@ -3,26 +3,40 @@ package com.searchengine.parser;
 import com.searchengine.model.Document;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.List;
 
 public class DocumentParser {
 
-    private final Tokenizer tokenizer = new Tokenizer();
+    public Document parse(int id, Path filePath) throws IOException {
 
-    public Document parse(int id, Path path) throws IOException {
+        String content = Files.readString(
+                filePath,
+                StandardCharsets.UTF_8
+        );
 
-        String content = Files.readString(path);
+        String fileName = filePath.getFileName().toString();
 
-        List<String> tokens = tokenizer.tokenize(content);
+        int wordCount = countWords(content);
 
         return new Document(
                 id,
-                path.getFileName().toString(),
-                path,
+                fileName,
+                filePath,
                 content,
-                tokens.size()
+                wordCount
         );
+    }
+
+    private int countWords(String content) {
+
+        if (content == null || content.isBlank()) {
+            return 0;
+        }
+
+        return content.trim()
+                .split("\\s+")
+                .length;
     }
 }
